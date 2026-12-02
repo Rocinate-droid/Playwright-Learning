@@ -1,6 +1,7 @@
 import { expect, request, test } from '@playwright/test';
 import { promises } from 'node:dns';
 import {APIUtils} from './utils/APIUtils';
+import { customTest } from './utils/fixturesDemo';
 
 /*
 If Id is present
@@ -35,6 +36,9 @@ test('OrderApi', async () => {
     console.log(orderResponse);
 })
 
+customTest('Fixtures Demo', async ({authenticatedPage})=> {
+    authenticatedPage.goto("https://rahulshettyacademy.com/client")
+})
 
 test('First Playwright Test', async ({ browser }) => {
     const context = await browser.newContext();
