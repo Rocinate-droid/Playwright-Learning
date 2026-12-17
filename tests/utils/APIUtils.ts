@@ -12,6 +12,9 @@ interface ApiStructure {
 }
 
 export class APIUtils implements ApiStructure {
+    static placeOrder(arg0: string, arg1: { country: string; productOrderedId: string; }) {
+        throw new Error('Method not implemented.');
+    }
 
     url: string;
     AuthMethod: AuthMethod;
